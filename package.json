@@ -1,0 +1,21 @@
+{
+  "name": "ao3-theme",
+  "displayName": "ao3 theme",
+  "description": "color theme for VSCode/VSCodium based on the documented ao3 style guide (https://github.com/otwcode/docs)",
+  "version": "0.0.1",
+  "engines": {
+    "vscode": "^1.146.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "ao3",
+        "uiTheme": "hc-light",
+        "path": "./themes/ao3-color-theme.json"
+      }
+    ]
+  }
+}
