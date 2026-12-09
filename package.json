@@ -1,7 +1,7 @@
 {
   "name": "ao3-theme",
   "displayName": "ao3 theme",
-  "description": "color theme for VSCode/VSCodium based on the documented ao3 style guide (https://github.com/otwcode/docs)",
+  "description": "color theme for VSCode/VSCodium based on the documented ao3 style guide (https://github.com/otwcode/docs). kudos to the Organization for Transformative Works for designing a recognizable and accessible theme. (created by an OTW volunteer, on my own personal behalf)",
   "version": "0.0.1",
   "engines": {
     "vscode": "^1.146.0"
